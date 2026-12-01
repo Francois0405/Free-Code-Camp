@@ -28,6 +28,12 @@ A collection of small HTML and CSS projects built while following the FreeCodeCa
 | Technical Documentation Page | Navigation and long-form documentation layout | [`Technical_Documentation_Page/`](1-Responsive_Web_Design/Technical_Documentation_Page/) |
 | Tribute Page | Structured content and responsive presentation | [`Tribute_Page/`](1-Responsive_Web_Design/Tribute_Page/) |
 
+## Screenshots
+
+| City Skyline | CSS Penguin | Registration Form |
+| --- | --- | --- |
+| ![City Skyline screenshot](1-Responsive_Web_Design/res/city_skyline.png) | ![CSS Penguin screenshot](1-Responsive_Web_Design/res/css_penguin.png) | ![Registration Form screenshot](1-Responsive_Web_Design/res/reg_form.png) |
+
 ## Technologies
 
 - HTML5
